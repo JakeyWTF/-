@@ -1,0 +1,6 @@
+{
+  "name": "Конструктор ревизий",
+  "description": "Мобильное веб-приложение для импорта бланков ревизии, ИИ-распознавания фото и учёта фактических остатков с экспортом в Excel и PDF.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
